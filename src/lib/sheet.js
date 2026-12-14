@@ -113,7 +113,7 @@ export function openSheet(project, href) {
          <span class="swatch" style="background:${project.lit}"></span>
        </span><span class="visually-hidden">deep, brand and light tones</span>`,
     ],
-    ['Status', `<span class="status status--on-ink">Live · checked ${verifiedLong()}</span>`],
+    ['Status', `<span class="status status--on-ink">Live, checked ${verifiedLong()}</span>`],
   ]
   dlg.querySelector('#sheet-specs').innerHTML = rows
     .map(([k, v]) => `<div class="spec-row"><dt>${k}</dt><dd>${v}</dd></div>`)
