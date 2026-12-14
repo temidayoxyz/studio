@@ -92,7 +92,7 @@ export function openSheet(project, href) {
 
   dlg.querySelector('#sheet-mark').innerHTML = markHTML(project, { size: '3.25rem' })
   dlg.querySelector('#sheet-eyebrow').innerHTML =
-    `<span>Nº ${String(project.n).padStart(2, '0')}</span><span>·</span><span>${esc(project.discipline)}</span>`
+    `<span>Nº ${String(project.n).padStart(2, '0')}</span><span>—</span><span>${esc(project.discipline)}</span>`
   const title = dlg.querySelector('#sheet-title')
   title.textContent = project.name
   title.dataset.face = project.face

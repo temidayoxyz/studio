@@ -72,7 +72,7 @@ function footerMarkup() {
       </div>
       <div class="footer-bottom">
         <span>© 2026 Studio</span>
-        <span><a href="${href('index.html')}#index" title="Every deployment re-checked">All fifty verified live · ${verifiedLong()}</a></span>
+        <span><a href="${href('index.html')}#index" title="Every deployment re-checked">All fifty verified live — ${verifiedLong()}</a></span>
         <a href="#top">Back to top ${icons.arrowUpRight}</a>
       </div>
     </div>`
